@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-20T00:05:27.688Z",
+  "updatedAt": "2026-11-30T02:15:05.633Z",
   "departamento": "Puno",
   "provincia": "San Román",
   "distritos": [
@@ -8,6 +8,16 @@
     "Cabanillas",
     "Caracoto",
     "San Miguel"
+  ],
+  "mesasPadron": [],
+  "localesEsperados": [
+    {
+      "provincia": "San Román",
+      "distrito": "Juliaca",
+      "colegio": "I.E. Politécnico Los Andes",
+      "mesasEst": 30,
+      "mesasCodigos": ""
+    }
   ],
   "resumenDistritos": [
     {
@@ -28,11 +38,11 @@
     },
     {
       "distrito": "Cabanillas",
-      "totalActas": 0,
-      "pandia": 0,
-      "jp": 0,
-      "blancos": 0,
-      "nulos": 0
+      "totalActas": 1,
+      "pandia": 59,
+      "jp": 25,
+      "blancos": 5,
+      "nulos": 2
     },
     {
       "distrito": "Caracoto",
@@ -51,5 +61,24 @@
       "nulos": 0
     }
   ],
-  "actas": []
+  "actas": [
+    {
+      "departamento": "Puno",
+      "provincia": "San Román",
+      "distrito": "Cabanillas",
+      "colegio": "Pandia",
+      "mesa": "08648",
+      "responsable": "Hector",
+      "pdfUrl": "",
+      "invalidated": false,
+      "observed": false,
+      "incidentNote": "",
+      "votos": {
+        "pandia": 59,
+        "jp": 25,
+        "blancos": 5,
+        "nulos": 2
+      }
+    }
+  ]
 }
